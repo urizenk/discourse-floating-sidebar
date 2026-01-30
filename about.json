@@ -1,0 +1,14 @@
+{
+  "name": "Floating Sidebar",
+  "component": true,
+  "license_url": "https://github.com/urizenk/discourse/blob/main/LICENSE",
+  "about_url": "https://github.com/urizenk/discourse",
+  "authors": "Custom Development",
+  "theme_version": "1.0.0",
+  "minimum_discourse_version": "2.7.0",
+  "maximum_discourse_version": null,
+  "assets": {},
+  "color_schemes": {},
+  "modifiers": {},
+  "learn_more": "https://github.com/urizenk/discourse#readme"
+}
